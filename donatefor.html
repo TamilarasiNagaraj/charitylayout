@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>HopeHands Foundation</title>
+
+  <!-- Inter Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+/>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header class="navbar">
+   <div class="logo" onclick="window.location.href='ho.html'">
+    <span class="logo-icon">⌂</span>
+    <span class="logo-text">HopeHands Foundation</span>
+  </div>
+
+  <nav class="nav-links">
+    <a href="home.html">Home</a>
+    <a href="about.html">About Us</a>
+    <a href="cause.html">Causes</a>
+    <a href="donatefor.html">Donate</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <button class="donate-btn" onclick="window.location.href='donatefor.html'">Donate Now</button>
+</header>
+  <section class="donate-section">
+    <h1>Make a Difference Today</h1>
+
+    <p class="donate-intro">
+      Your generous donation will help us continue our mission to support
+      communities in need. Choose an amount below or enter a custom amount
+      to make a secure donation.
+    </p>
+
+    <h3>Donor Information</h3>
+
+    <form class="donate-form">
+      <input type="text" placeholder="Name" required />
+      <input type="email" placeholder="Email" required />
+      <input type="text" placeholder="Address" required />
+
+      <!-- You can extend later with amount + payment -->
+    </form>
+  </section>
+
+<h3 class="donation-title">Select Donation Amount</h3>
+
+<div class="donation-amounts">
+  <button type="button" class="amount-btn">₹500</button>
+  <button type="button" class="amount-btn">₹1000</button>
+  <button type="button" class="amount-btn">₹2000</button>
+  <button type="button" class="amount-btn">Custom</button>
+</div>
+
+<input
+  type="text"
+  class="cause-input"
+  placeholder="Healthcare For Children"
+/>
+
+<div class="donate-action">
+  <button type="button" class="donate-secure-btn" onclick="window.location.href='secure.html'">
+    Donate Securely
+  </button>
+
+  <p class="secure-note">
+    Your donation is safe with us. We use secure payment processing.
+  </p>
+</div>
+
+
+<footer class="site-footer">
+  <div class="footer-links">
+    <a href="#">About Us</a>
+    <a href="#">Our Programs</a>
+    <a href="#">Volunteer</a>
+    <a href="#">Donate</a>
+    <a href="#">Contact</a>
+  </div>
+
+<div class="footer-social">
+  <a href="#" aria-label="Facebook">
+    <i class="fa-brands fa-facebook-f"></i>
+  </a>
+  <a href="#" aria-label="Twitter">
+    <i class="fa-brands fa-twitter"></i>
+  </a>
+  <a href="#" aria-label="Instagram">
+    <i class="fa-brands fa-instagram"></i>
+  </a>
+  <a href="#" aria-label="LinkedIn">
+    <i class="fa-brands fa-linkedin-in"></i>
+  </a>
+</div>
+
+  <p class="footer-copy">
+    © 2024 HopeHands Foundation. All rights reserved.
+  </p>
+</footer>
+
+
+
+
+</body>
+</html>
